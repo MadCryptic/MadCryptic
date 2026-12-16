@@ -21,9 +21,10 @@ For now, I've decided to step back from development and put my full attention in
 
 I don't know when I'll return to building things, but I hope that someday I'll look back at this little corner of GitHub and remember how everything started.
 
-Until then, I'll leave these memories here.
+ Until then, I'll leave these memories here.
+And yeah I was the Developer, the Artist and the Topper. And maybe still..😼
 
----
+  ---
 
 ෴*Not everything we leave behind is meant to be forgotten. Some things are worth keeping, simply because they were once a part of us.*෴
 
